@@ -1,0 +1,6 @@
+com\mycompany\oopstore\Main.class
+com\mycompany\oopstore\Product.class
+com\mycompany\oopstore\User.class
+com\mycompany\oopstore\Admin.class
+com\mycompany\oopstore\Customer.class
+services\Store.class
